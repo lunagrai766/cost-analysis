@@ -1,0 +1,9 @@
+{
+  "name": "cost-analysis-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Workspace TypeScript configuration matrix helper for cost-analysis",
+  "dependencies": {
+    "cost-analysis-resolver": "1.1.2"
+  }
+}
